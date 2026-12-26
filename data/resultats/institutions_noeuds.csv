@@ -1,0 +1,676 @@
+Id;Label;Pays;Categorie;Publications
+I1304598786;Program for Appropriate Technology in Health;US;nonprofit;10
+I4210112095;Université des Sciences, des Techniques et des Technologies de Bamako;ML;education;43
+I4210095529;GlaxoSmithKline (Belgium);BE;company;6
+I4210089966;London School of Hygiene & Tropical Medicine;GB;education;72
+I4405267417;Malaria Research and Training Center;ML;facility;42
+I4210163846;Institut de Recherche en Sciences de la Santé;BF;facility;350
+I145153352;Malaria Consortium;GB;nonprofit;9
+I47508984;Imperial College London;GB;education;39
+I4210131203;Ministère De La Santé;BF;government;41
+I99065089;Tsinghua University;CN;education;5
+I4403928428;Kamuzu University of Health Sciences;MW;education;3
+I194839184;Liverpool School of Tropical Medicine;GB;other;48
+I4210147120;Tropical Diseases Research Centre;ZM;facility;3
+I130929987;University of Mons;BE;education;3
+I129628643;Université Joseph Ki-Zerbo;BF;education;167
+I3131918342;Nazi Boni University;BF;education;138
+I78281549;Instituut voor Tropische Geneeskunde;BE;nonprofit;27
+I132053463;Université libre de Bruxelles;BE;education;26
+I61822063;ICF International (United States);US;company;2
+I4210143827;Centre National de Recherche et de Formation sur le Paludisme;BF;facility;101
+I4210164902;National Institute for Medical Research;TZ;facility;7
+I189158943;University of Milan;IT;education;2
+I112859197;Università di Camerino;IT;education;2
+I4210162260;Centre de Suivi Ecologique;SN;other;1
+I1293302089;Swedish Meteorological and Hydrological Institute;SE;government;1
+I96840727;Cheikh Anta Diop University;SN;education;20
+I1308126019;National Oceanic and Atmospheric Administration;US;government;1
+I4387930221;NOAA Climate Prediction Center;US;government;1
+I21360634;Council for Scientific and Industrial Research;ZA;government;1
+I69552723;University of Pretoria;ZA;education;6
+I2800273996;South African Weather Service;ZA;government;1
+I178169726;Southern Methodist University;US;education;1
+I157614274;University of Cape Town;ZA;education;1
+I4210156996;Centre Muraz;BF;other;85
+I4210105977;Institut Pasteur de la Guyane;GF;facility;2
+I157536573;Institut Pasteur;FR;nonprofit;15
+I204730241;Université Paris Cité;FR;education;11
+I136199984;Harvard University;US;education;13
+I4210095040;Shoklo Malaria Research Unit;TH;facility;1
+I4210126604;Mahidol Oxford Tropical Medicine Research Unit;TH;facility;10
+I54695851;Medicines for Malaria Venture;CH;nonprofit;8
+I56590836;Monash University;AU;education;2
+I4210089495;Université Thomas Sankara;BF;education;10
+I57206974;New York University;US;education;3
+I120250893;New York University Abu Dhabi;AE;education;6
+I4210148332;Barcelona Institute for Global Health;ES;healthcare;17
+I861853513;Sapienza University of Rome;IT;education;17
+I180670191;University of California, San Francisco;US;education;21
+I12323705;The Abdus Salam International Centre for Theoretical Physics (ICTP);IT;facility;1
+I4210162327;Centre de Recherche en Santé de Nouna;BF;government;33
+I102335020;Karlsruhe Institute of Technology;DE;education;1
+I4210111978;Remote Sensing Solutions (Germany);DE;company;1
+I2841861;Kenya Medical Research Institute;KE;facility;24
+I179225836;University of Augsburg;DE;education;1
+I4210154894;Centro de Investigación Biomédica en Red de Epidemiología y Salud Pública;ES;facility;6
+I98677209;University of Edinburgh;GB;education;1
+I4210129072;Centre for Immunity, Infection and Evolution;GB;healthcare;1
+I2802928900;Amsterdam UMC Location University of Amsterdam;NL;healthcare;19
+I92664306;Walter Reed Army Institute of Research;US;government;1
+I154526488;Inserm;FR;government;20
+I887064364;University of Amsterdam;NL;education;17
+I4210115097;Hospital Clínic de Barcelona;ES;healthcare;8
+I71999127;Universitat de Barcelona;ES;education;10
+I4405268343;Centro de Investigación Biomédica en Red Enfermedades Infecciosas;ES;facility;7
+I145902186;Burnet Institute;AU;nonprofit;2
+I7882870;University of Glasgow;GB;education;20
+I114292369;Ifakara Health Institute;TZ;nonprofit;15
+I145311948;Johns Hopkins University;US;education;8
+I4210151147;GlaxoSmithKline (Spain);ES;company;1
+I4210143458;Fundación Medina;ES;nonprofit;1
+I4387154763;Clinical Research Unit Nanoro;BF;facility;83
+I183067930;Shanghai Jiao Tong University;CN;education;2
+I24943067;Fudan University;CN;education;1
+I4210163756;Henan Provincial Center for Disease Control and Prevention;CN;government;1
+I95023434;University of KwaZulu-Natal;ZA;education;3
+I217085601;University of Namibia;NA;education;4
+I4391768242;State Key Laboratory of Genetic Engineering;CN;facility;1
+I152333232;National Institute for Parasitic Diseases;CN;government;3
+I184490438;Chinese Center For Disease Control and Prevention;CN;government;3
+I1336862989;Ministry of Health;ZM;government;1
+I4210159575;Huashan Hospital;CN;healthcare;1
+I4210159584;Ghana Health Service;GH;government;2
+I4210151833;Amsterdam UMC;NL;healthcare;22
+I124055696;University of Copenhagen;DK;education;10
+I4210116687;MRC Unit the Gambia;GM;facility;21
+I4210152712;Kintampo Health Research Centre;GH;healthcare;5
+I2802125050;United States Army Medical Research Directorate - Africa;KE;government;3
+I4287427;University of Lomé;TG;education;5
+I4405287017;Programme National de Lutte contre le Paludisme Togo;TG;government;6
+I4210166444;Institut de Recherche pour le Développement;FR;government;77
+I4210087127;Maladies Infectieuses et Vecteurs: Écologie, Génétique, Évolution et Contrôle;FR;facility;67
+I19894307;Université de Montpellier;FR;education;72
+I90344618;Medical Research Council;GB;government;13
+I1294671590;Centre National de la Recherche Scientifique;FR;government;71
+I158937107;Swiss Tropical and Public Health Institute;CH;facility;22
+I1850255;University of Basel;CH;education;20
+I4210119518;Centre Hospitalier Universitaire Yalgado Ouédraogo;BF;healthcare;21
+I4405263306;Heidelberg Institute of Global Health;DE;facility;9
+I97565354;University of Lausanne;CH;education;4
+I4399598439;Université de Ouahigouya;BF;education;3
+I4210117106;Polo d’Innovazione di Genomica;IT;facility;2
+I27483092;University of Perugia;IT;education;2
+I190082696;Durham University;GB;education;7
+I4210115601;Organisation de Coordination pour la lutte contre les Endémies en Afrique Centrale;CM;company;5
+I4210124929;Helmholtz Centre for Infection Research;DE;facility;1
+I4210118037;Manhiça Health Research Centre;MZ;facility;11
+I28046988;Kwame Nkrumah University of Science and Technology;GH;education;4
+I4405267625;KEMRI-Wellcome Trust Research Programme;KE;facility;13
+I4210115305;German Center for Infection Research;DE;facility;5
+I2802934949;Radboud University Medical Center;NL;healthcare;26
+I40120149;University of Oxford;GB;education;33
+I4210094118;Universitätsklinikum Tübingen;DE;healthcare;1
+I23923803;University of Exeter;GB;education;2
+I114027177;University of North Carolina at Chapel Hill;US;education;2
+I154840374;Muhimbili University of Health and Allied Sciences;TZ;education;2
+I76134821;Medical University of Vienna;AT;education;1
+I4210098386;Centre de Recherche Médicales de Lambaréné;GA;facility;8
+I138690464;University of Ghana;GH;education;16
+I913481162;Wageningen University & Research;NL;education;3
+I4210118448;Infectious Diseases Research Collaboration;UG;nonprofit;4
+I4210132989;Innovative Vector Control Consortium;GB;nonprofit;7
+I4210135357;Institut universitaire de cardiologie et de pneumologie de Québec;CA;education;16
+I43406934;Université Laval;CA;education;11
+I4210116536;Centre National de la Recherche Scientifique et Technologique;BF;facility;61
+I4405262603;Institut National de Santé Publique du Burkina Faso;BF;facility;52
+I4210145170;Hôpital Bichat-Claude-Bernard;FR;healthcare;2
+I4210117303;Institute of Health Research, Epidemiological Surveillance and Training;SN;nonprofit;1
+I4210108561;Institut de Recherche pour le Développement;SN;government;12
+I4210109141;Hôpital Européen;FR;healthcare;1
+I4210087487;Assistance Publique Hôpitaux de Marseille;FR;healthcare;4
+I165283593;École des Hautes Études en Santé Publique;FR;education;1
+I4210097159;Assistance Publique – Hôpitaux de Paris;FR;healthcare;7
+I39804081;Sorbonne Université;FR;education;6
+I4210121705;Pitié-Salpêtrière Hospital;FR;healthcare;4
+I4210159661;Economic & Social Sciences, Health Systems & Medical Informatics;FR;facility;5
+I4210162909;Hôpital de la Timone;FR;healthcare;5
+I4210133907;Institut Pierre Louis d‘Épidémiologie et de Santé Publique;FR;facility;2
+I21491767;Aix-Marseille Université;FR;education;10
+I151808059;Colorado School of Public Health;US;education;4
+I32971472;Yale University;US;education;3
+I126158947;Universidade Federal da Bahia;BR;education;1
+I91045830;Texas A&M University;US;education;1
+I4405268322;Radboud Institute for Health Sciences;NL;facility;3
+I92446798;Colorado State University;US;education;5
+I95457486;University of California, Berkeley;US;education;2
+I4210099762;Management Sciences for Health;US;nonprofit;3
+I4210090184;Malaria Consortium;UG;nonprofit;2
+I4210095057;Debiopharm (Switzerland);CH;company;1
+I200763008;Justus-Liebig-Universität Gießen;DE;education;3
+I4405260316;Université Daniel Ouezzin Coulibaly;BF;education;8
+I4210153406;Centre international de recherche-développement sur l'elevage en zone subhumide;BF;facility;9
+I4210105535;MedinCell (France);FR;company;2
+I28407311;University of Manchester;GB;education;3
+I4210106937;Medical Mission Institute;DE;other;3
+I146655781;University of Liverpool;GB;education;6
+I2799725268;Manchester Academic Health Science Centre;GB;healthcare;2
+I4405260921;CHU de Bogodogo;BF;healthcare;6
+I4210122444;University of Koudougou;BF;education;11
+I1309827724;International Vaccine Institute;KR;nonprofit;4
+I4210119417;Université d'Abomey-Calavi;BJ;education;12
+I130769515;Pennsylvania State University;US;education;5
+I121934306;Tufts University;US;education;1
+I3018483916;University Medical Center Utrecht;NL;healthcare;4
+I4210158917;Togolese Ministry of Health;TG;government;4
+I88155538;Universidad de Navarra;ES;education;1
+I4210088668;Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement;FR;government;16
+I149213910;University of Antwerp;BE;education;6
+I95674353;UCLouvain;BE;education;16
+I4405257352;University of Maryland School of Medicine;US;education;1
+I4210105654;World Health Organization;CH;government;6
+I51713134;University of Colorado Anschutz;US;education;4
+I4210154532;John Snow (United States);US;company;1
+I2800006345;Leiden University Medical Center;NL;healthcare;3
+I2802164966;University Hospital Heidelberg;DE;healthcare;16
+I4210153742;Jenner Institute;GB;facility;5
+I4405267309;European Vaccine Initiative;DE;nonprofit;7
+I108290504;University of Pisa;IT;education;4
+I27897274;Istituto Superiore di Sanità;IT;government;3
+I2802567020;Copenhagen University Hospital;DK;healthcare;4
+I2802709434;Rigshospitalet;DK;healthcare;3
+I101527212;Statens Serum Institut;DK;facility;5
+I4210091910;Noguchi Memorial Institute for Medical Research;GH;nonprofit;9
+I4210142844;Navrongo Health Research Centre;GH;healthcare;3
+I72227227;Makerere University;UG;education;3
+I8087733;University of Tübingen;DE;education;8
+I185261750;University of Toronto;CA;education;1
+I99464096;KU Leuven;BE;education;5
+I4210109357;Radboud Institute for Molecular Life Sciences;NL;facility;2
+I159885104;École Pratique des Hautes Études;FR;education;2
+I4210089824;Centre d'Écologie Fonctionnelle et Évolutive;FR;facility;1
+I112289208;United Nations Children's Fund;US;other;2
+I31746571;UNSW Sydney;AU;education;1
+I98285908;The University of Osaka;JP;education;5
+I4405287703;Research Institute for Microbial Diseases, The University of Osaka;JP;facility;5
+I4210155930;Infectious Diseases Data Observatory;GB;facility;6
+I4210134534;National Institute of Allergy and Infectious Diseases;US;facility;6
+I4210089633;Sanaria;US;company;3
+I1299303238;National Institutes of Health;US;government;9
+I4210115849;Emmes (United States);US;company;1
+I254651091;University of Health and Allied Sciences;GH;education;4
+I4210130454;Regent University College of Science and Technology;GH;education;2
+I4210140946;Ministry of Health;BW;government;1
+I52099693;University of York;GB;education;2
+I4400573159;University of Fada N'gourma;BF;education;7
+I33213144;University of Florida;US;education;3
+I4392738219;Special Programme for Research and Training in Tropical Diseases;CH;government;2
+I4403386494;Centre de Support en Santé Internationale;TD;nonprofit;1
+I1313865045;Catholic Relief Services;US;nonprofit;1
+I79793008;Université de Thiès;SN;education;1
+I4210095733;Centre de Recherche Médicale et Sanitaire;NE;facility;5
+I4387152612;Epicentre;FR;nonprofit;3
+I130359222;Université Abdou Moumouni;NE;education;4
+I45084792;University of Florence;IT;education;1
+I2801952686;Erasmus MC;NL;healthcare;3
+I4210087849;University of Rwanda;RW;education;2
+I16835326;University of St Andrews;GB;education;1
+I4210130057;Swiss Centre for Scientific Research;CI;nonprofit;6
+I4210148345;Rwanda Biomedical Center;RW;healthcare;2
+I150406212;University of Khartoum;SD;education;2
+I55143463;University of Turin;IT;education;1
+I145872427;Radboud University Nijmegen;NL;education;2
+I4210111138;Oncode Institute;NL;education;1
+I43545212;Ehime University;JP;education;2
+I4405287542;Proteo-Science Center, Ehime University;JP;facility;2
+I4405259637;Ecole de santé publique de Kinshasa;CD;education;1
+I34942010;University of Kinshasa;CD;education;8
+I4210137312;Institut National de Santé Publique;CI;facility;6
+I4210166242;Institut National d’Hygiène Publique;CI;education;1
+I56007636;Keele University;GB;education;10
+I4399657941;Institut des Sciences des Sociétés;BF;government;14
+I157591606;University of Malawi;MW;education;1
+I4210129097;Center for Global Health;US;government;7
+I4210164764;Division of Parasitic Diseases and Malaria;US;facility;8
+I170897317;Duke University;US;education;1
+I166337079;Queen Mary University of London;GB;education;1
+I4210093684;Dodowa Health Research Centre;GH;healthcare;2
+I1289490764;Centers for Disease Control and Prevention;US;government;13
+I91369620;Uganda Virus Research Institute;UG;facility;8
+I4210107484;U.S. President's Malaria Initiative;US;other;9
+I4405267562;Jhpiego;US;nonprofit;6
+I1342225141;Global Fund to Fight AIDS, Tuberculosis and Malaria;CH;nonprofit;3
+I4210166169;Ministry of Health;MZ;government;1
+I4210145426;Institut National de Santé Publique;GN;government;1
+I4399598350;Université Saint Thomas d’Aquin;BF;education;3
+I4405261680;Centre d’excellence africain pour la prévention et le contrôle des maladies transmissibles;GN;education;2
+I4210092501;Gamal Abdel Nasser University of Conakry;GN;education;2
+I4210111914;International Institute of Tropical Agriculture;KE;nonprofit;1
+I64180646;International Institute of Tropical Agriculture;NG;nonprofit;1
+I4210162782;Natural Resources Institute;GB;other;3
+I4210142681;International Institute of Tropical Agriculture;BJ;nonprofit;2
+I55060895;University of Greenwich;GB;education;3
+I1331070479;Université de Yaoundé I;CM;education;4
+I4210156601;African Society for Laboratory Medicine;ET;nonprofit;1
+I4210146951;Protein Potential (United States);US;company;1
+I4405253132;Amsterdam institute for Immunology and Infectious Diseases;NL;healthcare;10
+I1297502334;Ministry of Public Health;CD;government;1
+I4405268375;Institut Supérieur des Techniques Médicales de Kinshasa;CD;education;2
+I4210124406;Amsterdam Institute for Global Health and Development;NL;facility;3
+I177969490;University of Southern Denmark;DK;education;2
+I4210153851;Unité de Modélisation Mathématique et Informatique des Systèmes Complexes;FR;facility;1
+I4405264447;Université Pierre-et-Marie-Curie;FR;education;1
+I90843659;Université de Franche-Comté;FR;education;3
+I4405256580;Université Marie et Louis Pasteur;FR;education;3
+I1307323311;Hospital Sant Joan de Déu Barcelona;ES;healthcare;3
+I11932220;Institució Catalana de Recerca i Estudis Avançats;ES;nonprofit;4
+I107639228;University of Notre Dame;US;education;5
+I2801582665;United States Agency for International Development;US;government;7
+I168685008;International Centre of Insect Physiology and Ecology;KE;facility;1
+I4210126051;Université Pelefero Gon Coulibaly;CI;education;3
+I97231232;Nelson Mandela African Institution of Science and Technology;TZ;education;2
+I17024267;Université Nangui Abrogoua;CI;education;3
+I15057530;Université de Bordeaux;FR;education;2
+I4210106115;Bordeaux Population Health;FR;facility;2
+I192455969;York University;CA;education;1
+I1319360392;Eurac Research;IT;nonprofit;1
+I4210161606;African Field Epidemiology Network;UG;nonprofit;1
+I4210093885;African Field Epidemiology Network;NG;nonprofit;1
+I4210132209;Agence Nationale de l'Aviation Civile et de la Météorologie;SN;government;2
+I4210092571;Ministère de la Santé Publique et Action Sociale;SN;government;2
+I4210158649;Woodland Trust;GB;nonprofit;1
+I1334329717;World Bank;US;other;1
+I65285256;Pontificia Universidad Católica del Perú;PE;education;2
+I197097402;Universidad Peruana Cayetano Heredia;PE;education;3
+I36258959;University of California San Diego;US;education;3
+I4210150261;National University Health System;SG;education;3
+I4387154746;Escuela de Posgrado Newman;PE;education;1
+I165932596;National University of Singapore;SG;education;3
+I4405259621;Instituto de Medicina Tropical Alexander von Humboldt;PE;facility;3
+I150209017;Scripps Institution of Oceanography;US;facility;2
+I4210088869;Institut National de Recherche en Santé Publique;ML;government;1
+I141945490;University of British Columbia;CA;education;1
+I169381384;University of Groningen;NL;education;1
+I165779595;The University of Melbourne;AU;education;1
+I181233156;University of Oregon;US;education;1
+I75027704;University of Tennessee at Knoxville;US;education;1
+I4210156508;West African Health Organisation;BF;government;6
+I4210105943;Institut des Sciences de l'Evolution de Montpellier;FR;facility;1
+I4210122770;Université Officielle de Bukavu;CD;education;4
+I4210128224;Médecins Sans Frontières;CH;nonprofit;4
+I4210137367;Médecins Sans Frontières;ES;nonprofit;4
+I4537092;Addis Ababa University;ET;education;3
+I4210094393;Amref Health Africa;KE;nonprofit;2
+I78157869;University of Gezira;SD;education;4
+I909854389;London School of Economics and Political Science;GB;education;3
+I4210094754;Animal, Santé, Territoires, Risques et Ecosystèmes;FR;facility;4
+I131077856;Centre de Coopération Internationale en Recherche Agronomique pour le Développement;FR;facility;6
+I107606265;Broad Institute;US;nonprofit;3
+I2799451200;Malawi-Liverpool-Wellcome Trust Clinical Research Programme;MW;facility;2
+I2801357902;Instituto de Salud Carlos III;ES;nonprofit;5
+I353511720;Escuela Latinoamericana de Medicina;CU;education;1
+I4210145684;Institut Superieur Des Sciences De La Population;BF;facility;9
+I78934096;United Nations Population Fund;US;government;1
+I4210154983;Novavax (Sweden);SE;company;1
+I52357470;The Ohio State University;US;education;1
+I4405256986;Centre de recherche du CHU de Québec-Université Laval;CA;healthcare;3
+I4210139308;Centre hospitalier de l'Université Laval;CA;healthcare;1
+I4210095444;Saint Camillus International University of Health and Medical Sciences;IT;education;1
+I4387152310;Génomique évolutive, modélisation et santé;FR;facility;2
+I130238516;University of Minnesota;US;education;1
+I50702494;Milwaukee School of Engineering;US;education;1
+I204308271;Medical College of Wisconsin;US;education;2
+I172675005;Nanyang Technological University;SG;education;1
+I26604189;Shiv Nadar University;IN;education;1
+I135140700;University of Bonn;DE;education;3
+I1281389954;FIND;CH;nonprofit;5
+I134820265;Consejo Superior de Investigaciones Científicas;ES;government;1
+I4210148788;Instituto de Biomedicina de Valencia;ES;facility;1
+I4210153588;"Instituto de Parasitología y Biomedicina ""López - Neyra""";ES;facility;1
+I241749;University of Cambridge;GB;education;7
+I187293425;University of Ostrava;CZ;education;1
+I65163767;National Institute for Biological Standards and Control;GB;facility;1
+I51101395;Université Paris 1 Panthéon-Sorbonne;FR;education;1
+I4210088826;Centre d'Économie de la Sorbonne;FR;facility;1
+I4210150504;National Institute of Malariology, Parasitology and Entomology;VN;government;1
+I170238339;Duy Tan University;VN;education;2
+I4654613;University of Warsaw;PL;education;1
+I4405260474;Dominion University, Ibadan;NG;education;1
+I98243723;Kwara State University;NG;education;1
+I4210142299;Robert W. Holley Center for Agriculture & Health;US;facility;1
+I1312222531;Agricultural Research Service;US;government;3
+I4210087884;Hôpital Louis-Mourier;FR;healthcare;1
+I187531555;Lund University;SE;education;1
+I1443707;Jimma University;ET;education;1
+I4210135018;National Institute of Biomedical Research;CD;government;2
+I32284924;Copperbelt University;ZM;education;1
+I4210137126;Council for Scientific and Industrial Research;GH;facility;1
+I25399158;Mahidol University;TH;education;9
+I250207469;Mount Kenya University;KE;education;2
+I177877127;The University of Western Australia;AU;education;1
+I118564535;University of Bern;CH;education;3
+I175234967;The Kids Research Institute Australia;AU;nonprofit;1
+I4210137306;Stanford Medicine;US;healthcare;1
+I4210127310;Africa Health Research Institute;ZA;facility;3
+I97018004;Stanford University;US;education;3
+I22248866;AgroParisTech;FR;education;1
+I277688954;Université Paris-Saclay;FR;education;1
+I48615539;Université Félix Houphouët-Boigny;CI;education;6
+I2802500869;Biomedical Primate Research Centre;NL;nonprofit;1
+I4210092774;Hôpital Cochin;FR;healthcare;1
+I4387156468;Centre d'Investigation Clinique de Vaccinologie Cochin-Pasteur;FR;facility;1
+I4210127045;Indepth Network;GH;other;2
+I133999245;University of Nevada, Las Vegas;US;education;2
+I4387153084;UK Health Security Agency;GB;government;1
+I17974374;Universidade de São Paulo;BR;education;1
+I39555362;University of Warwick;GB;education;2
+I193662353;Utrecht University;NL;education;4
+I134542131;University of Ilorin;NG;education;4
+I4210087217;Méditerranée Infection Foundation;FR;other;1
+I4210093064;Santé Internationale de la mère et de l'enfant;FR;facility;2
+I4405269175;Risques Infectieux Tropicaux Microorganismes EmergentS;FR;facility;1
+I2802476451;Wellcome Sanger Institute;GB;nonprofit;2
+I4210165095;Institut Supérieur de Technologie Médicale;CM;education;1
+I4210143507;University Teaching Hospital of Yaounde;CM;healthcare;1
+I4405263204;Université de Bertoua;CM;education;1
+I223822909;Heidelberg University;DE;education;7
+I4405256218;Centre de recherche en aménagement et développement;CA;education;6
+I28166907;Karolinska Institutet;SE;education;4
+I4405268179;Chad National Malaria Control Programme;TD;government;2
+I4210136655;Malaria Consortium;US;nonprofit;1
+I204250578;University of California, Irvine;US;education;2
+I4210134464;Instituto Nacional de Saúde;MZ;government;1
+I27577105;University College Cork;IE;education;1
+I43439940;University of Southampton;GB;education;2
+I348769827;Public Health England;GB;government;1
+I244572783;Symbiosis International (Deemed University);IN;education;1
+I142263535;University of Nottingham;GB;education;1
+I52585520;Université des Antilles;GP;education;2
+I2800447973;University of French Guiana;GF;education;1
+I4387154878;UMR Espace-Dev;FR;facility;1
+I24715933;University of Reunion Island;RE;education;1
+I4210099038;Clinton Health Access Initiative;US;nonprofit;1
+I134560555;Université Toulouse III - Paul Sabatier;FR;education;3
+I4210140430;Pharmacochimie et Biologie pour le Développement;FR;facility;3
+I4405258862;Université de Toulouse;FR;education;3
+I4210117822;Diversité, adaptation et développement des plantes;FR;facility;1
+I298625061;Swedish University of Agricultural Sciences;SE;education;3
+I4405291997;École Normale Supérieure (Burkina Faso);BF;education;4
+I4210154657;Fondation pour l’innovation en Cadiométabolisme et Nutrition;FR;other;1
+I193670377;University of Karachi;PK;education;1
+I66946132;University of Maryland, College Park;US;education;2
+I12912129;Northeastern University;US;education;1
+I2801498763;Odense University Hospital;DK;healthcare;1
+I130346340;Bandim Health Project;GW;nonprofit;1
+I189268942;Universidad de Alcalá;ES;education;1
+I4210103601;Centro Nacional de Medicina Tropical;ES;facility;3
+I4210101141;Luxembourg Institute of Health;LU;nonprofit;2
+I4210161647;Institute for Disease Modeling;US;facility;4
+I201448701;University of Washington;US;education;2
+I1303444417;Gates Foundation;US;nonprofit;3
+I8764889;University of Gondar;ET;education;2
+I199702508;Jouf University;SA;education;1
+I4210165544;Abingdon Health (United Kingdom);GB;company;1
+I4405279184;UCSF Institute for Global Health Sciences;US;education;2
+I4405262518;Institut de Recherche Clinique du Bénin;BJ;facility;2
+I4210091437;Sorbonne Paris Cité;FR;other;1
+I4387156284;Université Paris Descartes;FR;education;1
+I180923762;University of Cologne;DE;education;1
+I2799391451;University Hospital Bonn;DE;healthcare;1
+I23120898;Terre des Hommes;CH;nonprofit;1
+I4399598442;Institut de Recherche en Sciences Appliquées et Technologies;BF;facility;4
+I4210141021;Innovations for Poverty Action;RW;nonprofit;1
+I1313272365;Innovations for Poverty Action;US;nonprofit;1
+I111979921;Northwestern University;US;education;2
+I29894533;Charles Darwin University;AU;education;2
+I4210085939;Menzies School of Health Research;AU;nonprofit;2
+I4210093292;Centre Hospitalier Universitaire de Montpellier;FR;healthcare;2
+I4402554173;Pathogenesis and Control of Chronic and Emerging Infections;FR;facility;2
+I4210128919;Établissement Français du Sang;FR;healthcare;4
+I161593684;Stockholm University;SE;education;2
+I4210153523;Istituto Pasteur;IT;nonprofit;4
+I152899642;Johnson C. Smith University;US;education;3
+I192619145;University of the Witwatersrand;ZA;education;8
+I4387155312;National Institute for Communicable Diseases;ZA;government;2
+I117723502;University of N'Djamena;TD;education;3
+I25871817;Oxford Policy Management;GB;other;1
+I4210155576;Osaka University Hospital;JP;healthcare;1
+I74801974;The University of Tokyo;JP;education;1
+I4405286826;Institute of Medical Science, The University of Tokyo;JP;facility;1
+I4405287342;Immunology Frontier Research Center, The University of Osaka;JP;facility;1
+I4210086383;National Institute of Biomedical Innovation, Health and Nutrition;JP;facility;1
+I94402716;Bernhard Nocht Institute for Tropical Medicine;DE;facility;2
+I4210106126;Université des Sciences de la Santé;GA;education;1
+I4210108711;University Medical Center Hamburg-Eppendorf;DE;healthcare;2
+I3018075036;Sanofi (France);FR;company;1
+I4210111804;Sanofi (United States);US;company;1
+I161372803;Strathmore University;KE;education;3
+I4210088386;Sysmex (Germany);DE;company;1
+I4210113384;Universidad Católica de Santa Fe;AR;education;1
+I4210111905;Public Health Institute;US;healthcare;1
+I4210117619;Novartis (United States);US;company;2
+I1283582996;Novartis (Switzerland);CH;company;2
+I4210090302;Novartis (India);IN;company;2
+I4210138991;Institut Pasteur de Côte d'Ivoire;CI;nonprofit;2
+I4405277452;MRC/UVRI & LSHTM Uganda Research Unit;UG;facility;4
+I76782289;National Institute of Malaria Research;IN;facility;1
+I4210137838;Institut Pasteur de Dakar;SN;nonprofit;4
+I2898336195;The Netherlands Cancer Institute;NL;healthcare;1
+I123387679;Uppsala University;SE;education;2
+I16904388;Eduardo Mondlane University;MZ;education;2
+I197869895;Anhui Medical University;CN;education;1
+I4405275231;Mitsui Chemicals Crop & Life Solutions, Inc (Japan);JP;company;1
+I4210152248;Mitsui Chemicals (Japan);JP;company;1
+I1336263701;Centre for Human Genetics;GB;facility;3
+I4210154448;Respiratory and Meningeal Pathogens Research Unit;ZA;other;1
+I4388891768;Emory Global Health Institute;US;education;1
+I4210147381;Oxford University Hospitals NHS Trust;GB;healthcare;3
+I150468666;Emory University;US;education;1
+I4210153582;Ministère de la Santé Publique;NE;government;1
+I4210152550;Abt Global (United States);US;company;4
+I3019917394;Schulman, Ronca & Bucuvalas;US;company;4
+I4405268911;Vaccine Research Center;US;facility;1
+I1312537475;Naval Medical Research Command;US;facility;1
+I2799966111;Ministère de la Santé et de l'Hygiène Publique;ML;government;1
+I4210151218;Université André Salifou;NE;education;3
+I2802927161;Donka Hospital;GN;healthcare;1
+I4405271753;University Of Calabar Teaching Hospital;NG;healthcare;1
+I144693123;University of Buea;CM;education;1
+I103225651;Fondazione Edmund Mach;IT;other;1
+I27804330;Brown University;US;education;2
+I172039944;Dominican University of California;US;education;1
+I4210088650;Center for Grain and Animal Health Research;US;facility;1
+I1336096307;United States Department of Agriculture;US;government;1
+I133771110;University of Cape Coast;GH;education;1
+I869660684;University of the Western Cape;ZA;education;3
+I10091056;Kanazawa University;JP;education;1
+I205349734;Hokkaido University;JP;education;1
+I146500386;Jichi Medical University;JP;education;1
+I4405286760;Institute for Genetic Medicine, Hokkaido University;JP;facility;1
+I4210150114;Oxford University Clinical Research Unit;VN;facility;2
+I87048295;Wellcome Trust;GB;nonprofit;2
+I4401726826;Fonctionnement agroécologique et performances des systèmes de culture horticoles;FR;facility;1
+I165143802;The University of Queensland;AU;education;1
+I4210119199;Aurum Institute;ZA;nonprofit;1
+I72352591;Balsillie School of International Affairs;CA;education;1
+I32597200;Ghent University;BE;education;4
+I43777268;Nagasaki University;JP;education;1
+I4396570567;Pathogens Host Arthropod Vectors Interfaces;FR;facility;1
+I185839726;Institut Universitaire de France;FR;education;2
+I4210163384;Centre Hospitalier Universitaire de Tokoin;TG;healthcare;1
+I68947357;Université de Strasbourg;FR;education;4
+I4210111041;Antigen Discovery (United States);US;company;2
+I145722265;University of Thessaly;GR;education;2
+I4210161075;Kantonsspital Aarau;CH;healthcare;2
+I2801112126;University Hospital of Bern;CH;healthcare;2
+I4210121311;Private University in the Principality of Liechtenstein;LI;education;2
+I4210091584;Institut de Recherche pour le Développement;CG;government;1
+I52325;Fundação Oswaldo Cruz;BR;facility;1
+I4210139787;Istituto Zooprofilattico Sperimentale delle Venezie;IT;healthcare;1
+I1344073410;Howard Hughes Medical Institute;US;facility;1
+I4210139266;Institut de Formation et de Recherche Démographiques;CM;facility;2
+I4400600960;Université de Yaoundé II;CM;education;2
+I205889620;International Centre for Diarrhoeal Disease Research;BD;facility;1
+I121797337;Leiden University;NL;education;1
+I4210091279;Université Sorbonne Paris Nord;FR;education;1
+I27895137;Gembloux Agro-Bio Tech;BE;education;2
+I157674565;University of Liège;BE;education;2
+I166825849;Tampere University;FI;education;1
+I2801942218;Hvidovre Hospital;DK;healthcare;1
+I4210090236;National Human Genome Research Institute;US;facility;2
+I10947320;South African Medical Research Council;ZA;other;2
+I4210145324;Hôpitaux Universitaires de Strasbourg;FR;healthcare;3
+I4210146449;MRC University of Glasgow Centre for Virus Research;GB;government;1
+I90267481;Umeå University;SE;education;1
+I4210107858;Agincourt Health and Socio-Demographic Surveillance System;ZA;other;1
+I2799614521;Royal Botanic Gardens, Kew;GB;archive;1
+I4210142014;Institut Montpelliérain Alexander Grothendieck;FR;facility;1
+I4210131988;Université Jean Lorougnon Guédé;CI;education;1
+I4210163386;Ministry of Health and Public Hygiene;GN;government;1
+I4405276945;Laboratoire de Recherche International Environnement, Santé & Sociétés;SN;facility;3
+I4210115082;Centro de Investigación Biomédica en Red;ES;facility;1
+I4210112726;Florida Medical Entomology Laboratory;US;healthcare;2
+I859038795;Virginia Tech;US;education;1
+I4210133373;Institut Pasteur de Madagascar;MG;nonprofit;1
+I20089843;Princeton University;US;education;1
+I207227095;Nnamdi Azikiwe University;NG;education;1
+I4405265380;Institute of Food and Agricultural Sciences;US;facility;2
+I4210116466;Institute of Cytology and Genetics;RU;facility;1
+I4210102026;Université du Sine Saloum El-Hâdj Ibrahima NIASS;SN;education;1
+I4210115256;Jackson Laboratory;US;nonprofit;1
+I2799945547;Connecticut Agricultural Experiment Station;US;government;1
+I4391012531;National Institutes of Health;MY;government;1
+I196355604;National Research Tomsk State University;RU;education;1
+I4210130795;Institute for Medical Research;MY;facility;1
+I4210110687;Centre International de Recherches Médicales de Franceville;GA;other;1
+I105292261;Ministry of Health;MY;government;1
+I4210162625;TropIQ Health Sciences;NL;healthcare;3
+I163423212;University of Douala;CM;education;3
+I4210089144;Centre National pour la Recherche Scientifique et Technique (CNRST);MA;government;2
+I4405274273;Anthropologie Bio-Culturelle, Droit, Éthique & Santé;FR;facility;2
+I2802309713;Fondation Jean Dausset-CEPH;FR;nonprofit;1
+I4210112918;Theories and Approaches of Genomic Complexity;FR;facility;2
+I4210144005;Centre d’Immunologie de Marseille-Luminy;FR;facility;1
+I4210100019;Institut de l'Environnement et Recherches Agricoles;BF;facility;3
+I4405260103;Centre for Research in Infectious Diseases;CM;facility;2
+I4210134274;Health Center;US;healthcare;1
+I4405263289;Hôpital du Mali;ML;healthcare;1
+I4405286174;National Research Center for Protozoan Diseases, Obihiro University of Agriculture and Veterinary Medicine;JP;facility;1
+I115498069;Jikei University School of Medicine;JP;education;1
+I83041830;Deggendorf Institute of Technology;DE;education;2
+I165862685;St George's, University of London;GB;education;1
+I4387154818;International Severe Acute Respiratory and Emerging Infection Consortium;GB;other;2
+I4210131477;Université des Sciences et Techniques de Masuku;GA;education;1
+I4405262524;Institut Régional de Santé Publique;BJ;government;3
+I4405273452;Expertise France;FR;government;1
+I41343362;University of Bamako;ML;education;1
+I134231150;University of Lubumbashi;CD;education;2
+I4405262780;West African Centre for Cell Biology of Infectious Pathogens;GH;facility;1
+I71267560;University of Naples Federico II;IT;education;1
+I4405263123;Instituto de Ciências Biomédicas Albel Salazar;PT;education;1
+I4210113655;Université de Parakou;BJ;education;3
+I154425047;University of Alberta;CA;education;1
+I39422238;University of Illinois Chicago;US;education;1
+I2279609970;Université de Lille;FR;education;1
+I4210093650;Centre hospitalier universitaire de Québec;CA;healthcare;1
+I4387153790;Centre de Recherche Droits et Perspectives du droit;FR;facility;1
+I4394709096;Centre d'études internationales et européennes;FR;facility;1
+I51556381;University of Virginia;US;education;2
+I137724175;University of Antananarivo;MG;education;2
+I96009557;Ebonyi State University;NG;education;1
+I4210129448;African Population and Health Research Center;KE;healthcare;2
+I4391767983;African Union Development Agency-New Partnership for Africa's Development;ZM;government;1
+I135310074;University of Wisconsin–Madison;US;education;1
+I114457229;University of Geneva;CH;education;2
+I4210099665;Biomedical Research and Training Institute;ZW;healthcare;1
+I13469542;Vrije Universiteit Brussel;BE;education;1
+I865915315;Vrije Universiteit Amsterdam;NL;education;1
+I1326125022;Guttmacher Institute;US;nonprofit;1
+I133388076;Gulu University;UG;education;1
+I4210165170;Ministry of Health;RW;government;2
+I178331978;Université de Dschang;CM;education;1
+I4405267537;HERD International (Nepal);NP;company;1
+I4210138699;Zambart;ZM;facility;1
+I197610006;University of Lagos;NG;education;1
+I2800848520;Lagos University Teaching Hospital;NG;healthcare;1
+I39343248;Humboldt-Universität zu Berlin;DE;education;1
+I62916508;Technical University of Munich;DE;education;1
+I2738703131;Commissariat à l'Énergie Atomique et aux Énergies Alternatives;FR;government;1
+I4210086877;University of Kara;TG;education;1
+I2802229882;Centre Hospitalier Universitaire Vaudois;CH;healthcare;1
+I3129555431;University Hospital Regensburg;DE;healthcare;1
+I4210115514;Caucaseco Scientific Research Center;CO;facility;1
+I34077901;Juntendo University;JP;education;1
+I4210155580;University of the Ryukyus University Hospital;JP;healthcare;1
+I4210136522;Tokyo Women's Medical University;JP;education;1
+I32915989;University of the Ryukyus;JP;education;1
+I4210144718;Universidad de Ingeniería y Tecnología;PE;education;1
+I84392919;Temple University;US;education;1
+I1280755829;Peace Corps;US;government;1
+I121748325;Universidad Complutense de Madrid;ES;education;1
+I3019667749;Laboratoire HydroSciences Montpellier;FR;facility;1
+I112713213;Université Gaston Berger;SN;education;1
+I4210093867;World Vision International;GB;nonprofit;1
+I4387152908;Centre d’Investigation Clinique des Hôpitaux Universitaires de Strasbourg;FR;facility;1
+I4210130325;Hôpitaux Universitaires Henri-Mondor;FR;healthcare;1
+I4210093621;Hammersmith Medicines Research;GB;healthcare;1
+I2801179840;Churchill Hospital;GB;healthcare;1
+I3019246885;Centre Hospitalier Universitaire Henri-Mondor;FR;healthcare;1
+I137982388;Janssen (Belgium);BE;company;1
+I4210154236;Janssen (Netherlands);NL;company;1
+I4210131399;Mwanza Intervention Trials Unit;TZ;facility;1
+I4210088942;NIHR Oxford Biomedical Research Centre;GB;government;1
+I2800255189;Makerere University Walter Reed Project;UG;nonprofit;1
+I4210119150;Institut de Recherche Vaccinale;FR;facility;1
+I100532134;Lyon 1 Université;FR;education;1
+I4210155724;Centre Hospitalier Universitaire de Rennes;FR;healthcare;1
+I4210161906;Centre International de Recherche en Infectiologie;FR;facility;1
+I4210116274;CIC Rennes;FR;facility;1
+I129604602;The University of Sydney;AU;education;1
+I4210097961;École Nationale Supérieure des Ingénieurs en Arts Chimiques et Technologiques;FR;education;1
+I4210114712;Laboratoire de Chimie Agro-Industrielle;FR;facility;1
+I4210136418;Institut National Polytechnique Félix Houphouët-Boigny;CI;education;1
+I205747304;Institut National Polytechnique de Toulouse;FR;education;1
+I4387156203;DEval – Deutsches Evaluierungsinstitut der Entwicklungszusammenarbeit;DE;facility;1
+I4405277711;Microbiologie Intégrative et Moléculaire;FR;facility;1
+I4387155603;Organisation Nucléaire et Oncogenèse;FR;facility;1
+I8901234;Foundation for Research and Technology Hellas;GR;facility;1
+I109954829;Agricultural University of Athens;GR;education;1
+I4405261900;École Nationale Supérieure Polytechnique de Yaoundé;CM;education;1
+I4210141093;Catholic University of Central Africa;CM;education;1
+I4210105723;FORTH Institute of Molecular Biology and Biotechnology;GR;facility;1
+I4405273027;Higher Institute for Scientific and Medical Research;CM;nonprofit;1
+I4210139943;World Health Organization Regional Office for Africa;CG;government;1
+I11892038;University of Nigeria;NG;education;1
+I4387153971;Recherches Translationnelles sur le VIH et les Maladies Infectieuses;FR;facility;1
+I56067802;Université de Rennes;FR;education;1
+I4210087209;Ecosystèmes, Biodiversité, Evolution;FR;facility;1
+I4405258264;Université Rennes 1;FR;education;1
+I84218800;University of California, Davis;US;education;1
+I4405255059;University of New Mexico Health Sciences Center;US;education;1
+I2802603891;Academy of Nutrition and Dietetics;US;nonprofit;1
+I162608824;University of Sussex;GB;education;1
+I141596103;University of Lisbon;PT;education;1
+I100063501;Brighton and Sussex Medical School;GB;education;1
+I4405255504;Centro de Estatística e Aplicações;PT;facility;1
+I200777214;National and Kapodistrian University of Athens;GR;education;1
+I9360294;University of Bologna;IT;education;1
+I70931966;Université de Montréal;CA;education;1
+I4405290955;Institut de recherche en biologie végétale;CA;education;1
+I4405258929;KCMC University;TZ;education;1
+I24359323;Robert Koch Institute;DE;government;1
+I2799300731;Norwich Research Park;GB;archive;1
+I1118541;University of East Anglia;GB;education;1
+I4387153886;University of Tampere;FI;education;1
+I45129253;University College London;GB;education;1
+I4210139466;Médecins Sans Frontières;NL;nonprofit;1
+I4210144233;Holbæk Sygehus;DK;healthcare;1
+I1326498283;Institut national de recherche en sciences et technologies du numérique;FR;government;1
+I4210152724;Institut du Cerveau;FR;facility;1
+I4210126154;FAO/IAEA Agriculture and Biotechnology Laboratories;AT;facility;1
+I1281029379;International Atomic Energy Agency;AT;nonprofit;1
+I4210100735;West African Science Service Centre on Climate Change and Adapted Land Use;GH;facility;1
+I4210165020;Health Protection Research Unit in Emerging and Zoonotic Infections at University of Liverpool;GB;healthcare;1
+I4210125691;Population Services International;IN;nonprofit;1
+I4210101285;Walloon Agricultural Research Centre;BE;facility;1
+I4210133408;Population Services International;US;nonprofit;1

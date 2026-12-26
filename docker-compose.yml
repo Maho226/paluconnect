@@ -1,0 +1,10 @@
+services:
+  paluconnect:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - ./var:/app/var   # mémoire SQLite et journal des actions conservés hors du conteneur
+    restart: unless-stopped

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PaluConnect</title>
+<meta name="claude:search" content="Prototype de l'agent PaluConnect : un assistant conversationnel qui recommande des collaborateurs aux chercheurs sur le paludisme au Burkina Faso, à partir du réseau réel de cosignatures OpenAlex. Une fenêtre de discussion à gauche et, à droite, les coulisses de l'agent qui montrent chaque outil appelé. Démo d'agent IA avec outils, recommandation et analyse de réseau.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F6F4EE,#0E2120);--panel:light-dark(#FFFFFF,#16302E);--ink:light-dark(#14211F,#EAF1EF);--soft:light-dark(#55625F,#A9BFBB);--dark:#12302F;--teal:light-dark(#2A6F6B,#6FC1B9);--acc:light-dark(#B5541A,#F0A15E);--line:light-dark(#DCD6C8,#2A4744)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Space Grotesk',Arial,sans-serif;line-height:1.1;margin:0}
+button,input,textarea{font:inherit}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--dark);color:#F6F4EE;padding:22px clamp(16px,4vw,40px)}
+header .in{max-width:1320px;margin:auto;display:flex;flex-wrap:wrap;gap:12px 32px;align-items:end;justify-content:space-between}
+header h1{font-size:clamp(30px,4vw,44px)}
+header h1 span{color:#F0A15E}
+header p{margin:6px 0 0;color:#C9DAD7;max-width:60ch}
+.stats{display:flex;gap:24px;flex-wrap:wrap}
+.stats div{font-size:14px;color:#C9DAD7}
+.stats b{display:block;font:700 26px 'Space Grotesk',Arial,sans-serif;color:#F6F4EE}
+</style>
+<header><div class="in">
+<div><h1>Palu<span>Connect</span></h1><p>Agent de mise en relation : il recommande des collaborateurs à partir du réseau réel des publications sur le paludisme au Burkina Faso.</p></div>
+<div class="stats"><div><b>625</b>articles 2020-2025</div><div><b>3 027</b>chercheurs</div><div><b>675</b>institutions</div><div><b>80</b>pays</div></div>
+</div></header>
+
+<style>
+main{max-width:1320px;margin:auto;padding:24px clamp(16px,4vw,40px) 40px;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:24px}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:14px}
+#chat{display:flex;flex-direction:column;height:min(78vh,820px);min-height:520px}
+#fil{flex:1;overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:14px}
+.m{max-width:88%;padding:12px 16px;border-radius:14px;white-space:normal}
+.m.u{align-self:flex-end;background:var(--dark);color:#F6F4EE;border-bottom-right-radius:4px}
+.m.a{align-self:flex-start;background:light-dark(#F1EEE6,#1D3B38);border-bottom-left-radius:4px}
+.m.a ul{margin:6px 0;padding-left:20px}.m.a p{margin:0 0 8px}.m.a p:last-child{margin:0}
+.m.a b{color:light-dark(#12302F,#FFFFFF)}
+.tw{overflow-x:auto;margin:6px 0 10px}.tw table{border-collapse:collapse;font-size:15px}.tw th{text-align:left;background:var(--dark);color:#F6F4EE;padding:6px 12px}.tw td{padding:6px 12px;border-bottom:1px solid var(--line)}
+#mode{display:inline-block;margin-top:4px;font-weight:600;color:var(--acc)}
+.m.err{background:light-dark(#FBE9E1,#3A2018);color:var(--ink)}
+.hello h2{font-size:24px;margin-bottom:6px}.hello p{color:var(--soft);margin:0 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{border:1px solid var(--teal);background:transparent;color:var(--ink);border-radius:999px;padding:9px 14px;min-height:44px;cursor:pointer;text-align:left;font-size:15px}
+.chips button:hover{background:light-dark(#E6F0EE,#1D3B38)}
+form{display:flex;gap:10px;padding:14px;border-top:1px solid var(--line)}
+textarea{flex:1;resize:none;border:1px solid var(--line);border-radius:10px;padding:11px 14px;font-size:16px;background:var(--bg);color:var(--ink);height:48px}
+.go{background:var(--acc);color:#fff;border:0;border-radius:10px;padding:0 20px;min-height:48px;font-weight:600;cursor:pointer}
+.go:disabled{opacity:.5;cursor:default}
+.note{font-size:13px;color:var(--soft);padding:0 16px 12px}
+</style>
+<section class="box" id="chat" aria-label="Discussion avec l'agent">
+<div id="fil">
+<div class="hello"><h2>Bonjour, je suis l'agent PaluConnect.</h2><p>Dites-moi qui vous êtes ou ce que vous cherchez. J'interroge le réseau réel des cosignatures et je justifie chaque proposition.</p>
+<div class="chips" id="chips"></div></div>
+</div>
+<form id="f"><label for="q" style="position:absolute;left:-9999px">Votre message</label><textarea id="q" placeholder="Ex. : Je suis Issiaka Soulama, propose-moi des partenaires africains hors de mon équipe"></textarea><button class="go" id="go" type="submit">Envoyer</button></form>
+<p class="note" id="note">L'agent propose, le chercheur décide : aucun message n'est envoyé à qui que ce soit.</p>
+</section>
+
+<style>
+#side{display:flex;flex-direction:column;gap:24px}
+.box h3{font-size:19px;padding:16px 18px 0}
+.box .sub{color:var(--soft);font-size:14px;padding:2px 18px 0;margin:0}
+#trace{list-style:none;margin:0;padding:12px 18px 18px;display:flex;flex-direction:column;gap:10px;max-height:46vh;overflow-y:auto}
+#trace li{border-left:4px solid var(--teal);background:light-dark(#F6F4EE,#1D3B38);padding:9px 12px;border-radius:0 8px 8px 0;font-size:14px}
+#trace li b{font-family:'Space Grotesk',Arial,sans-serif;color:var(--acc);font-size:15px}
+#trace li code{font-size:13px;color:var(--soft);overflow-wrap:anywhere}
+#trace li.vide{border-left-color:var(--line);color:var(--soft)}
+details{padding:12px 18px 18px}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+details ol,details ul{margin:8px 0 0;padding-left:22px;font-size:15px;color:var(--soft)}
+details li{margin-bottom:4px}
+.tools{display:flex;flex-wrap:wrap;gap:6px;padding:10px 18px 18px}
+.tools span{font-size:13px;border:1px solid var(--line);border-radius:6px;padding:4px 8px;font-family:'Space Grotesk',Arial,sans-serif}
+</style>
+<aside id="side">
+<section class="box" aria-label="Coulisses de l'agent">
+<h3>Coulisses de l'agent</h3>
+<p class="sub">Chaque outil appelé par le modèle, avec ses paramètres et ce qu'il a renvoyé. <span id="mode"></span></p>
+<ul id="trace"><li class="vide">Aucun outil appelé pour l'instant.</li></ul>
+</section>
+<section class="box" aria-label="Skill et outils">
+<h3>Skill et outils branchés</h3>
+<details open><summary>Skill « recommander-collaborateurs »</summary>
+<ol><li>Identifier le chercheur (outil chercher_chercheur)</li><li>Lire sa position dans le réseau et sa communauté (profil_reseau)</li><li>Chercher des partenaires hors de sa communauté, joignables par un co-auteur commun (recommander_partenaires)</li><li>Prioriser les chercheurs africains hors Burkina et les « ponts »</li><li>Justifier chaque proposition par les données ; ne rien inventer</li></ol>
+</details>
+<div class="tools" id="tools"></div>
+</section>
+</aside>
+</main>
+
+<style>
+footer{max-width:1320px;margin:auto;padding:0 clamp(16px,4vw,40px) 32px;color:var(--soft);font-size:14px}
+</style>
+<footer>Données : OpenAlex (licence CC0), articles « malaria » 2020-2025 avec au moins un auteur basé au Burkina Faso, collecte du 24/12/2026. Communautés : Louvain ; centralités : PageRank et intermédiarité. Projet final ESMT — code source : PaluConnect (FastAPI + Claude).</footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const OUTILS=['chercher_chercheur','profil_reseau','recommander_partenaires','institutions_cles','partenaires_pays_burkina','rechercher_publications','experts_par_theme','verifier_doi','appels_financement'];
+$('tools').innerHTML=OUTILS.map(o=>`<span>${o}</span>`).join('');
+const EX=['Je suis Issiaka Soulama : propose-moi 3 partenaires africains hors de mon équipe','Quelles institutions servent de ponts dans le réseau ?','Avec quels pays le Burkina copublie-t-il le plus ?','Trouve des articles sur la résistance aux insecticides'];
+$('chips').innerHTML=EX.map((e,i)=>`<button type="button" data-i="${i}">${esc(e)}</button>`).join('');
+let session;try{session=localStorage.getItem('pc-session')}catch(e){}
+if(!session){session='web-'+Math.random().toString(36).slice(2,10);try{localStorage.setItem('pc-session',session)}catch(e){}}
+fetch('/api/sante').then(r=>r.json()).then(s=>{$('mode').textContent=s.mode==='claude'?'Mode : Claude (API Anthropic)':'Mode : démonstration sans clé API (agent à règles)'}).catch(()=>{});
+
+function md(t){
+  const lines=esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').split('\n');let h='',ul=false,tb=null;
+  const endT=()=>{if(tb){h+='<div class="tw"><table>'+tb.map((r,i)=>'<tr>'+r.map(c=>i?`<td>${c}</td>`:`<th>${c}</th>`).join('')+'</tr>').join('')+'</table></div>';tb=null}};
+  for(const l of lines){
+    if(/^\s*\|.*\|\s*$/.test(l)){if(ul){h+='</ul>';ul=false}const cells=l.trim().slice(1,-1).split('|').map(c=>c.trim());if(cells.every(c=>/^:?-{2,}:?$/.test(c)))continue;(tb||(tb=[])).push(cells);continue}
+    endT();
+    const hd=l.match(/^\s*#{1,4}\s+(.*)/);if(hd){if(ul){h+='</ul>';ul=false}h+=`<p><b>${hd[1]}</b></p>`;continue}
+    const m=l.match(/^\s*(?:[-•*]|\d+\.)\s+(.*)/);
+    if(m){if(!ul){h+='<ul>';ul=true}h+=`<li>${m[1]}</li>`}else{if(ul){h+='</ul>';ul=false}if(l.trim())h+=`<p>${l}</p>`}}
+  endT();return h+(ul?'</ul>':'');
+}
+function bubble(cls,html){const d=document.createElement('div');d.className='m '+cls;d.innerHTML=html;$('fil').appendChild(d);$('fil').scrollTop=1e9;return d}
+function showTrace(trace,modele){
+  $('trace').innerHTML=(trace.length?trace.slice().reverse().map(t=>`<li><b>${esc(t.outil)}</b><br><code>${esc(JSON.stringify(t.entree))}</code><br>${esc(t.resume)}</li>`).join(''):'<li class="vide">Aucun outil appelé pour cette réponse.</li>')+`<li class="vide">Modèle : ${esc(modele)}</li>`;
+}
+let busy=false;
+async function ask(q){
+  if(busy||!q.trim())return;busy=true;$('go').disabled=true;$('q').value='';
+  bubble('u',esc(q));const out=bubble('a','<p>Réflexion…</p>');
+  try{
+    const r=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({session,message:q})});
+    const d=await r.json();if(!r.ok)throw new Error(d.detail||r.statusText);
+    out.innerHTML=md(d.reponse);showTrace(d.trace,d.modele);
+  }catch(e){out.className='m err';out.textContent='Erreur : '+e.message}
+  busy=false;$('go').disabled=false;$('q').focus();$('fil').scrollTop=1e9;
+}
+$('f').addEventListener('submit',e=>{e.preventDefault();ask($('q').value)});
+$('q').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();ask($('q').value)}});
+$('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(b)ask(EX[+b.dataset.i])});
+}
+</script>
+</body>
+</html>
